@@ -1,0 +1,21 @@
+Welcome to the veschov wiki!
+
+The Algebraic Foundation of Combat Analysis
+Given a set :math:C of combatants, we define a Graded Vector Space :math:V representing the totality of a combat encounter.
+
+.. math::
+
+V = \bigoplus_{k=1}^{n} V_k
+
+Where :math:k represents the Grade (Round) of the encounter, and :math:n is the total number of rounds.
+
+The Interaction Basis
+For each grade :math:V_k, the basis is formed by the set of all unique interactions between a source actor :math:i and a target actor :math:j. Each interaction is represented by an Augmented Basis Vector :math:\mathbf{e}_{i,j}.
+
+We define the Defensive Subspace as a 5-dimensional manifold representing the dissipation of potential energy. Each vector :math:\vec{v} \in V_k is defined as:
+
+.. math::
+
+\vec{v}{i,j} = \begin{bmatrix} d{hull} \ d_{apex} \ d_{iso} \ d_{shield} \ d_{mit} \end{bmatrix} \in \mathbb{R}^5
+
+To capture the discrete offensive state, we augment this space with a Boolean flag :math:\mathbb{1}_{crit} \in \{0, 1\}, denoting the presence of a critical hit.
